@@ -14,7 +14,7 @@ android {
         versionName = "1.4.3"
 
         ndk {
-            abiFilters += listOf("arm64-v8a")
+            abiFilters += listOf("armeabi-v7a")
         }
 
     }
@@ -68,7 +68,7 @@ val compileJoyConNative by tasks.registering(Exec::class) {
     val compiler = file("$toolchain/bin/$executableName")
     val source = file("src/main/cpp/joycon_evdev.cpp")
     val output = layout.buildDirectory.file(
-        "generated/joyconJni/arm64-v8a/libjoycon_evdev.so"
+        "generated/joyconJni/armeabi-v7a/libjoycon_evdev.so"
     )
 
     inputs.file(source)
@@ -78,7 +78,7 @@ val compileJoyConNative by tasks.registering(Exec::class) {
     }
     commandLine(
         compiler.absolutePath,
-        "--target=aarch64-none-linux-android30",
+        "--target=armv7a-none-linux-androideabi30",
         "--gcc-toolchain=${toolchain.absolutePath}",
         "--sysroot=${file("$toolchain/sysroot").absolutePath}",
         "-fPIC",
