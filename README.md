@@ -1,3 +1,57 @@
+RayNeo Pocket TV Pro Compatibility
+
+I created this fork because the original Joy-Con Bridge APK would not install on my RayNeo Pocket TV Pro.
+
+All work was done by ChatGPT..  I dont know how to do any of this stuff..
+
+My goal was to use two wireless NYXI Hyperion 2 controllers as a single gamepad for PS5 Remote Play through PXPlay while wearing XR glasses.
+
+The original application worked perfectly on my Samsung Galaxy S25 Ultra, but was compiled exclusively for 64-bit ARM devices.
+
+Changes made
+
+Changed the target architecture to armeabi-v7a (32-bit ARM).
+
+Updated the native library compilation target and output directory.
+
+Fixed an obsolete Android SDK package dependency in the GitHub Actions workflow.
+
+Preserved the original controller-merging functionality.
+
+Confirmed working setup
+
+RayNeo Pocket TV Pro
+
+NYXI Hyperion 2 controllers
+
+Shizuku Next
+
+Joy-Con Bridge 1.4.3 (32-bit build)
+
+PXPlay
+
+VITURE XR glasses
+
+No root or bootloader unlocking required.
+
+Installation
+
+Download the compiled APK from the repository's Actions artifacts.
+
+Install and start Shizuku.
+
+Pair both controllers through Bluetooth.
+
+Install Joy-Con Bridge and grant Shizuku permissions.
+
+Enable combined controller mode.
+
+Launch PXPlay.
+
+Full credit to the original Joy-Con Bridge developer, zzsmoky. This fork simply adapts their application for 32-bit Android devices.
+
+Enjoy walking around your living room, joycons hanging from your wrists, living in the future!
+
 # Joy-Con Bridge
 
 面向 Android 12 及以上设备的本地 Joy-Con 输入桥。应用通过
